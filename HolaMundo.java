@@ -1,5 +1,14 @@
+import java.util.Scanner;
+
 public class HolaMundo {
     public static void main(String[] args) {
-        System.out.println("¡Hola, mundo me tiro un pedo!");
+        Scanner teclado = new Scanner(System.in);
+
+        System.out.print("¿Cómo te llamas? ");
+        String nombre = teclado.nextLine();
+
+        System.out.println("¡Hola, " + nombre + "!");
+
+        teclado.close();
     }
 }
