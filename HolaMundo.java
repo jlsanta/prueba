@@ -7,7 +7,7 @@ public class HolaMundo {
         System.out.print("¿Cómo te llamas? ");
         String nombre = teclado.nextLine();
 
-        System.out.println("¡Hola, " + nombre + "!");
+        System.out.println("¡Hola capullo, " + nombre + "!");
 
         teclado.close();
     }
